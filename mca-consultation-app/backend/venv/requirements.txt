@@ -1,0 +1,11 @@
+flask
+flask-cors
+transformers
+huggingface-hub
+sentencepiece
+spacy
+wordcloud
+matplotlib
+vaderSentiment
+nltk
+# CPU-friendly torch install will be done separately (see below)
